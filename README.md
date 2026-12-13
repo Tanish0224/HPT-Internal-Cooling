@@ -103,4 +103,4 @@ The design allocates 3.15% of core flow to coolant, and the project thermal mode
 | [`EVIDENCE_INDEX.md`](EVIDENCE_INDEX.md) | where each number comes from |
 | [`figures/`](figures/README.md) | figures and their sources |
 
-are covered by [`ASSET_NOTICE.md`](ASSET_NOTICE.md).
+Python scripts in [`scripts/`](scripts/README.md) are MIT-licensed ([`LICENSE`](LICENSE)); CAD files, figures, and recorded design/verification data are covered by [`ASSET_NOTICE.md`](ASSET_NOTICE.md).
